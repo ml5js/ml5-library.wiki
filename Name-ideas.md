@@ -5,3 +5,5 @@
 * LM5.js
 * lema.js (learning machines)
 * lema5.js
+* cml.js (creative machine learning)
+* mlgc.js (machine learning gets creativity)
