@@ -12,7 +12,6 @@
    - [ ] Teachable Machine Integration - ensure library versions are sync'd.
    - [ ] Updating the ml5 library references in the examples to the latest version
    - [ ] Batch uploading to the p5 web editor
-   - [ ] 
 * [ ] Testing!!!
 * [ ] Uploading ml5-examples to Glitch.com
 * [ ] Offline support for all models - need to check all features (I believe bodypix is the only one not currently available offline)
