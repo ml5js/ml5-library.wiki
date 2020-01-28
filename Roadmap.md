@@ -23,6 +23,7 @@
 
 ### Higher Priority
 * [ ] Issues: general housekeeping and maintenance
+* [ ] API Standardization: Ensure consistent syntax and behavior across library
 
 ### Lower Priority
 * [ ] Face-api:
