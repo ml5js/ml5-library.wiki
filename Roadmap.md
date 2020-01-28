@@ -34,6 +34,8 @@
    - [ ] e.g. DBScan, PCA, ISODATA
 * [ ] Hand Pose Estimation
 * [ ] CartoonGAN
+* [ ] Teachable Machine Pose Classification integration
+* [ ] `ml5.neuroEvolution()` (@shiffman to address via [Nature of Code](https://github.com/nature-of-code/noc-syllabus-S20)
 
 
 ## Examples
