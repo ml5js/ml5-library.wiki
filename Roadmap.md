@@ -2,10 +2,22 @@
 
 **pls ignore: work in progress**
 
-## Library & DevOps
+## DevOps
+
+* [ ] Rollup and Modularization
+* [ ] Node.js Support for ml5
+* [ ] Release process knowledge sharing & streamlining
+
+
+## Library
+
 
 ## Examples
 
+
 ## Website
+
+* [ ] Design & functionality makeover - Website 3.0
+* [ ] Netlify CMS integration
 
 ## Training
