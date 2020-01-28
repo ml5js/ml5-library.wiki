@@ -7,8 +7,14 @@
 * [ ] Rollup and Modularization
    - [ ] Allow for e.g. `import @ml5/ml5-image-classifier` or `import @ml5/ml5-bodypix`
 * [ ] Node.js Support for ml5
+   - [ ] Allowing to use tensorflow-node :) 
 * [ ] Release process knowledge sharing & streamlining
    - [ ] Teachable Machine Integration - ensure library versions are sync'd.
+   - [ ] Updating the ml5 library references in the examples to the latest version
+   - [ ] Batch uploading to the p5 web editor
+   - [ ] 
+* [ ] Testing!!!
+* [ ] Uploading ml5-examples to Glitch.com
 
 
 
@@ -28,10 +34,13 @@
 
 ## Examples
 
+## Design
+
 
 ## Website
 
 * [ ] Design & functionality makeover - Website 3.0
 * [ ] Netlify CMS integration
+- [ ]  Make “how-to” video for adding content to m5-website
 
 ## Training
