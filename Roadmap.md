@@ -34,7 +34,7 @@
    - [ ] e.g. DBScan, PCA, ISODATA
 * [ ] Hand Pose Estimation
 * [ ] CartoonGAN
-
+* [ ] Universal Sentence Encoder
 
 ## Examples
 
