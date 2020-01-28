@@ -15,6 +15,7 @@
    - [ ] 
 * [ ] Testing!!!
 * [ ] Uploading ml5-examples to Glitch.com
+* [ ] Offline support for all models - need to check all features (I believe bodypix is the only one not currently available offline)
 
 
 
@@ -34,8 +35,11 @@
 
 ## Examples
 
+TBD
+
 ## Design
 
+TBD
 
 ## Website
 
@@ -44,3 +48,12 @@
 - [ ]  Make “how-to” video for adding content to m5-website
 
 ## Training
+
+TBD
+
+## Community
+
+- [ ] Community Statement and Enforcement
+- [ ] Licensing
+- [ ] User's Beginner's Guide to ml5.js
+- [ ] Developer's Guide to ml5.js
