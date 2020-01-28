@@ -16,6 +16,7 @@
 * [ ] Testing!!!
 * [ ] Uploading ml5-examples to Glitch.com
 * [ ] Offline support for all models - need to check all features (I believe bodypix is the only one not currently available offline)
+* [ ] Include non-minified version of ml5 on npm: https://github.com/ml5js/ml5-library/issues/205
 
 ### Up for discussion
 - [ ] Typescript Support
@@ -34,8 +35,6 @@
    - [ ] e.g. DBScan, PCA, ISODATA
 * [ ] Hand Pose Estimation
 * [ ] CartoonGAN
-* [ ] Teachable Machine Pose Classification integration
-* [ ] `ml5.neuroEvolution()` (@shiffman to address via [Nature of Code](https://github.com/nature-of-code/noc-syllabus-S20))
 
 
 ## Examples
