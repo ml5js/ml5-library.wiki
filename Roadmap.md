@@ -17,6 +17,8 @@
 * [ ] Uploading ml5-examples to Glitch.com
 * [ ] Offline support for all models - need to check all features (I believe bodypix is the only one not currently available offline)
 
+### Up for discussion
+- [ ] Typescript Support
 
 
 ## Library
