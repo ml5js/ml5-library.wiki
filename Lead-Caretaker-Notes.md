@@ -15,7 +15,7 @@ This document catalogs some of the things you as a ml5.js lead might think about
 * You will identify and prioritize various projects and coordinate efforts with contributors (e.g. work-study or external). 
 * You are watching, responding to, linking between, and generally managing issues and pull requests (this will be a bulk of the time!).
 * Making sure documentation is up-to-date 
-* Wnsuring that ml5 is considering everything, specifically with regards to ethics, accessibility, and inclusion.
+* Ensuring that ml5 is considering everything, specifically with regards to ethics, accessibility, and inclusion.
     * This means you will make sure that ml5 does not support features that harm, discriminate based on race, age, gender, class, or disadvantage anyone or anything, especially already vulnerable populations. 
     * In times of uncertainty, you are responsible to reach out to collaborators and experts that can advise on how to proceed. 
 * Propose ways to improve the library or the overall user experience of using or developing ml5.
