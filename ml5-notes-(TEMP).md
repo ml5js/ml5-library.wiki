@@ -154,7 +154,7 @@ The one thing to note is that the following steps are to handle merge conflicts 
    $ (with-p5): git commit -m "bumps version"
    $ (with-p5): git push origin with-p5
    ```
-2. Checkout `withoutp5` update the version, add and commit your changes, and push up to the remote branch.
+2. Checkout `without-p5` update the version, add and commit your changes, and push up to the remote branch.
    ```sh
    # update the ml5 version to version 0.4.2 in index.html
    $ (without-p5): git add .
