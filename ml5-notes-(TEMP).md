@@ -1,6 +1,11 @@
 # Maintenance Guidelines & DevOps (Internal)
 
-
+## `ml5-library`:
+* Branches of importance:
+   * `release`: the version that is on the CDN and published to NPM
+   * `development`: for new features not yet in release
+   * `gh-pages` :for documentation
+  
 ***
 # Making a ml5 release
 
