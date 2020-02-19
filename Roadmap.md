@@ -60,3 +60,22 @@ TBD
 - [ ] Licensing
 - [ ] User's Beginner's Guide to ml5.js
 - [ ] Developer's Guide to ml5.js
+
+## Notes
+
+* **Browser testing**
+  - https://github.com/ml5js/ml5-library/issues/194, https://github.com/ml5js/ml5-library/issues/661 // safari crashing
+  - https://github.com/ml5js/ml5-library/issues/231 // hardware support list
+* **new features**:
+  - lipnet: https://github.com/ml5js/ml5-library/issues/197
+  - rnnoise: https://github.com/ml5js/ml5-library/issues/239
+* **model updates and improvements**:
+  - pix2pix improvements: https://github.com/ml5js/ml5-library/issues/198
+  - feature extractor loading models relative path: https://github.com/ml5js/ml5-library/issues/238
+* **Documentation**:
+  - new neural network class documentation updates
+* **Code of Conduct**:
+  - DO NOT allow people to email maintainers directly via email bombarding with requests - this would count for me as a violation of the code of conduct
+  - language that expresses urgency that pressures maintainers and may otherwise be considered unprofessional: e.g. https://github.com/ml5js/ml5-library/issues/661 "matter of life and death" 
+  - language that indicates value judgement 
+  - sketchRNN options: https://github.com/ml5js/ml5-library/issues/243
